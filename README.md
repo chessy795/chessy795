@@ -21,7 +21,7 @@
 ### Computational Verification, MT Evaluation & Frontier Benchmarks
 | Paper | Latest Zenodo DOI | Code & Data | Notes |
 |---|---|---|---|
-| **LingVerify / CorpusLean:** Lean 4 formal verification of linguistics measurement libraries (`v1.0`) | https://doi.org/10.5281/zenodo.25059088 | [Repo](https://github.com/chessy795/ling-verify) | Lean 4 + empirical audit across 1,500 extracts |
+| **LingMath:** Machine-checked mathematical foundations for quantitative linguistics in Lean 4 (`v2.0`) | https://doi.org/10.5281/zenodo.25076575 | [Repo](https://github.com/chessy795/ling-verify) · [HF](https://huggingface.co/datasets/chessy795/lingmath-lean4) | 127 LingMath + 33 CorpusLean verified Lean 4.36 theorems (0 `sorry`) |
 | **SEANCE-Fast:** Dependency drift & high-throughput psycholinguistic lexicon tools (`v1.6`) | https://doi.org/10.5281/zenodo.25056234 | [Repo](https://github.com/chessy795/seance-fast) | Submitted (*Behavior Research Methods*) |
 | **What Neural MT Metrics Miss?** QE inversion & Sinitic variety blindness across 23 translators (`v2.2`) | https://doi.org/10.5281/zenodo.25056288 | [Repo](https://github.com/chessy795/small-translators) | v1 submitted (*CALL*) |
 | **Do machine translators take idioms literally?** (`v1.3`) | https://doi.org/10.5281/zenodo.25056716 | [Repo](https://github.com/chessy795/spoken-idioms-mt) | Spoken CJK/EN idiom MT + glossary repair |
