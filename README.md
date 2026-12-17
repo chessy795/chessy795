@@ -1,11 +1,27 @@
 # Peter Pang
 
-**Independent Researcher, Hong Kong** · BA (Hons), English and Communication, The Hong Kong Polytechnic University (2026)  
+**Applied NLP Researcher & Data Scientist · Hong Kong**  
+BA (Hons) in English and Applied Linguistics, The Hong Kong Polytechnic University (2026)  
 **ORCID:** [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604) · **Hugging Face:** [huggingface.co/chessy795](https://huggingface.co/chessy795) · **Email:** `22080209d@connect.polyu.hk`
 
 ---
 
+I build multilingual benchmarks and software for analysing speech and text. I’m especially interested in errors that survive an apparently good test score. I work in Python, R, TypeScript and Lean 4 and am open to remote research and engineering roles.
+
+## Selected work
+
+- [Translation evaluation](https://github.com/chessy795/small-translators) — Compared 23 systems on 1,000 segments and checked regional Chinese writing conventions alongside automatic scores.
+- [ParticleBench](https://doi.org/10.5281/zenodo.25097309) — Built 400 paired contexts across Hong Kong Cantonese, Japanese, Korean and English to test whether models respond to changes in context.
+- [Classification audit](https://github.com/chessy795/rlonely-discourse-study) — Held out authors, threads and time periods to investigate what a forum classifier could actually identify.
+- [LingMath and CorpusLean](https://doi.org/10.5281/zenodo.25076575) — Used Lean 4 to check mathematical assumptions behind quantitative language measures.
+- [Speech research](https://doi.org/10.5281/zenodo.25272984) — Reanalysed 2,288 readings across 17 languages to examine how timing affects estimates of information rate.
+- [Longitudinal survey analysis](https://doi.org/10.5281/zenodo.25315268) — Compared hypothetical outreach lists for 126,482 adults across 23 settings. [Aggregate data](https://huggingface.co/datasets/chessy795/living-alone-future-loneliness)
+
+From April to August 2026, I worked remotely as a Part-Time Student Assistant to Prof. Phoenix W. Y. Lam in PolyU’s Department of English and Communication. I helped prepare a corpus of Hong Kong travel discussions and supported topic modelling, keyword analysis and concordance checks.
+
 ## Research Portfolio
+
+The linked preprints and research materials are shared for inspection and reuse under their respective terms.
 
 ### Multilingual Lexicography, Phraseology & Historical Comparison
 | Paper | Latest Zenodo DOI | Code & Data | Notes |
